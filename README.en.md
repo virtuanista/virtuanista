@@ -6,35 +6,56 @@
 
 <a href="https://mogub.app/instalar"><img alt="Install free" src="https://img.shields.io/badge/MOGUB-Install_free-8b6cff?style=for-the-badge"></a> <a href="https://www.npmjs.com/package/@mogub/mcp"><img alt="npm" src="https://img.shields.io/badge/MOGUB-npm-cb3837?style=for-the-badge&logo=npm&logoColor=white"></a> <a href="https://github.com/mogubstudio/mogub#conectar-por-mcp"><img alt="MCP" src="https://img.shields.io/badge/MOGUB-MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"></a> <a href="https://github.com/mogubstudio/mogub"><img alt="GitHub" src="https://img.shields.io/badge/MOGUB-GitHub-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
 
-### Development · Technology · Artificial Intelligence
+### Pepe Alvar · Data &amp; AI Engineer · Madrid, remote
 
-[![Explore the projects](https://img.shields.io/badge/🚀_EXPLORE_THE_PROJECTS-virtuanista.github.io-b84a06?style=for-the-badge)](https://virtuanista.github.io/en/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-virtuanista.github.io-b84a06?style=for-the-badge)](https://virtuanista.github.io/en/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pepe_Alvar-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/pepe-alvar/)
-[![itch.io](https://img.shields.io/badge/itch.io-virtuanista-fa5c5c?style=for-the-badge)](https://virtuanista.itch.io)
 
-Explore my projects, technologies, developments, latest progress and next tasks.
+</div>
 
-## 🎮 Featured
+Ten years working with data at Quirónsalud (SQL, PySpark ETL, BI for management) and, since 2025, building products with AI: **MOGUB**, a local AI studio with an MCP connector, tools for working with agents, and 3D games as a technical lab. Open to a remote role in data or applied AI.
 
-Newest to oldest.
+## 🫧 MOGUB: my main project
 
-<p align="center">
-<a href="https://virtuanista.github.io/parkour-template/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/parkour-oscuro-en.webp"><img src="img/parkour-claro-en.webp" width="400" alt="Parkour Template: Third-person parkour template to start your game. Open"></picture></a>
-<a href="https://virtuanista.github.io/ceniza-protocolo-bastion/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/ceniza-oscuro-en.webp"><img src="img/ceniza-claro-en.webp" width="400" alt="CENIZA: Protocolo Bastión: First-person wave survival shooter. Play"></picture></a>
-<a href="https://virtuanista.github.io/retro-fantasy-shooter/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/retro-oscuro-en.webp"><img src="img/retro-claro-en.webp" width="400" alt="Retro Fantasy Shooter: 8-bit shoot'em up with 7 zones and 8 bosses. Play"></picture></a>
-<a href="https://virtuanista.github.io/myrmex/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/myrmex-oscuro-en.webp"><img src="img/myrmex-claro-en.webp" width="400" alt="MYRMEX: Real-time strategy with ant colonies. Play"></picture></a>
-<a href="https://virtuanista.github.io/isleta/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/isleta-oscuro-en.webp"><img src="img/isleta-claro-en.webp" width="400" alt="Isleta: Build and decorate your own island. Play"></picture></a>
-<a href="https://github.com/virtuanista/neon-arena"><picture><source media="(prefers-color-scheme: dark)" srcset="img/neon-oscuro-en.webp"><img src="img/neon-claro-en.webp" width="400" alt="NEON ARENA: Real-time multiplayer 2D PvP shooter. Code"></picture></a>
-</p>
+A local AI studio for Windows: websites and programs, images, video and 3D, voice, sourced web search and questions about your own documents, all on your computer and with no cloud. Free plan and Pro plan (€9/month). Design, development, website and distribution, solo.
 
-## 🧊 Tools, AI and 3D
+| | |
+|---|---|
+| 🌐 **Websites and programs** | Describe what you want and get a working site or program, with a live preview |
+| 🎨 **Image, video and 3D** | Create and edit with instructions, remove backgrounds, animate images and turn a photo into a 3D model |
+| 🎙️ **Voice and search** | Real-time conversation and web answers with sources |
+| 📚 **Documents and notes** | Ask questions about your PDFs, Word files and notes, and see where each answer comes from |
+| 🔌 **For engineers** | OpenAI-compatible API and MCP server ([`@mogub/mcp`](https://www.npmjs.com/package/@mogub/mcp), Pro plan) to use your local model from Claude, Cursor or any MCP client |
+| 🧩 **In your browser** | Chrome and Edge extension that brings Ópalo to the pages you visit |
+
+```powershell
+irm https://mogub.app/instalar.ps1 | iex
+```
+
+[Install](https://mogub.app/instalar) · [Docs](https://mogub.app/docs/) · [Code and MCP](https://github.com/mogubstudio/mogub#conectar-por-mcp)
+
+## ⚙️ Engineering
+
+Tools for working with data, with AI agents and with your own computer.
 
 <p align="center">
 <a href="https://virtuanista.github.io/data-miner/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="img/dataminer-oscuro-en.webp"><img src="img/dataminer-claro-en.webp" width="400" alt="DataMiner: Searches up to 45 sources at once, extracts the content and downloads the files. Website"></picture></a>
 <a href="https://virtuanista.github.io/knowledge-atlas/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/atlas-oscuro-en.webp"><img src="img/atlas-claro-en.webp" width="400" alt="Knowledge Atlas: Six fractal graphs with 5,958 sources. Opens on OSINT. Open"></picture></a>
 <a href="https://vxtop.github.io/prisma/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="img/prisma-oscuro-en.webp"><img src="img/prisma-claro-en.webp" width="400" alt="Prisma: Talk and work with Claude in a 3D space. Website"></picture></a>
 <a href="https://vxtop.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/vxtop-oscuro-en.webp"><img src="img/vxtop-claro-en.webp" width="400" alt="vxtop: A read-only 3D observatory of your computer. Website"></picture></a>
+<a href="https://virtuanista.github.io/vision/"><img src="img/vision-fija.webp" width="400" alt="VISION: An interface made only of dots. Website"></a>
 <a href="https://github.com/soniditos/soniditos-desktop/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="img/soniditos-oscuro-en.webp"><img src="img/soniditos-claro-en.webp" width="400" alt="Soniditos Desktop: Official Soniditos desktop client. Download"></picture></a>
+</p>
+
+## 🎮 Games and 3D
+
+A technical lab: deterministic simulation, authoritative networking, and art and sound generated by code.
+
+<p align="center">
+<a href="https://virtuanista.github.io/parkour-template/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/parkour-oscuro-en.webp"><img src="img/parkour-claro-en.webp" width="400" alt="Parkour Template: Third-person parkour template to start your game. Open"></picture></a>
+<a href="https://virtuanista.github.io/ceniza-protocolo-bastion/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/ceniza-oscuro-en.webp"><img src="img/ceniza-claro-en.webp" width="400" alt="CENIZA: Protocolo Bastión: First-person wave survival shooter. Play"></picture></a>
+<a href="https://virtuanista.github.io/myrmex/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/myrmex-oscuro-en.webp"><img src="img/myrmex-claro-en.webp" width="400" alt="MYRMEX: Real-time strategy with ant colonies. Play"></picture></a>
+<a href="https://github.com/virtuanista/neon-arena"><picture><source media="(prefers-color-scheme: dark)" srcset="img/neon-oscuro-en.webp"><img src="img/neon-claro-en.webp" width="400" alt="NEON ARENA: Real-time multiplayer 2D PvP shooter. Code"></picture></a>
 </p>
 
 <details>
@@ -43,6 +64,7 @@ Newest to oldest.
 
 | Since | Project | What it does | |
 |:--|:--|:--|:--|
+| 2026&#8209;11 | [**MOGUB**](https://github.com/mogubstudio/mogub) | Local AI studio for Windows, with an API and an MCP server. | [Website](https://mogub.app/) |
 | 2026&#8209;11 | [**Parkour Template**](https://github.com/virtuanista/parkour-template) | Third-person parkour template to start your game. | [Details](https://virtuanista.github.io/en/#parkour) |
 | 2026&#8209;11 | [**DataMiner**](https://github.com/virtuanista/data-miner) | Searches up to 45 sources at once, extracts the content and downloads the files. | [Details](https://virtuanista.github.io/en/#dataminer) |
 | 2026&#8209;11 | [**Knowledge Atlas**](https://github.com/virtuanista/knowledge-atlas) | Six fractal graphs with 5,958 sources. Opens on OSINT. | [Details](https://virtuanista.github.io/en/#atlas) |
@@ -86,15 +108,5 @@ Newest to oldest.
 </p>
 
 <p align="center">
-	Repository made by <a href="https://github.com/virtuanista" target="_blank">virtu 🎣</a>
+	Copyright &copy; 2026 Pepe Alvar
 </p>
-
-<p align="center">
-	<img src="https://open.soniditos.com/cat_footer.svg" alt="Cat" />
-</p>
-
-<p align="center">
-	Copyright &copy; 2026
-</p>
-
-</div>
