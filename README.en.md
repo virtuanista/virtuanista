@@ -33,7 +33,6 @@ Newest to oldest.
 <a href="https://virtuanista.github.io/data-miner/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="img/dataminer-oscuro-en.webp"><img src="img/dataminer-claro-en.webp" width="400" alt="DataMiner: Searches up to 45 sources at once, extracts the content and downloads the files. Website"></picture></a>
 <a href="https://virtuanista.github.io/knowledge-atlas/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/atlas-oscuro-en.webp"><img src="img/atlas-claro-en.webp" width="400" alt="Knowledge Atlas: Six fractal graphs with 5,958 sources. Opens on OSINT. Open"></picture></a>
 <a href="https://vxtop.github.io/prisma/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="img/prisma-oscuro-en.webp"><img src="img/prisma-claro-en.webp" width="400" alt="Prisma: Talk and work with Claude in a 3D space. Website"></picture></a>
-<a href="https://github.com/virtuanista/gamehub"><picture><source media="(prefers-color-scheme: dark)" srcset="img/gamehub-oscuro-en.webp"><img src="img/gamehub-claro-en.webp" width="400" alt="GameHub: Local workspace to produce a complete video game. Code"></picture></a>
 <a href="https://vxtop.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/vxtop-oscuro-en.webp"><img src="img/vxtop-claro-en.webp" width="400" alt="vxtop: A read-only 3D observatory of your computer. Website"></picture></a>
 <a href="https://github.com/soniditos/soniditos-desktop/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="img/soniditos-oscuro-en.webp"><img src="img/soniditos-claro-en.webp" width="400" alt="Soniditos Desktop: Official Soniditos desktop client. Download"></picture></a>
 </p>
@@ -49,23 +48,16 @@ Newest to oldest.
 | 2026&#8209;11 | [**Knowledge Atlas**](https://github.com/virtuanista/knowledge-atlas) | Six fractal graphs with 5,958 sources. Opens on OSINT. | [Details](https://virtuanista.github.io/en/#atlas) |
 | 2026&#8209;11 | [**VISION**](https://github.com/virtuanista/vision) | An interface made only of points. | [Details](https://virtuanista.github.io/en/#vision) |
 | 2026&#8209;11 | [**Prisma**](https://github.com/vxtop/prisma) | Talk and work with Claude in a 3D space. | [Details](https://virtuanista.github.io/en/#prisma) |
-| 2026&#8209;11 | [**GameHub**](https://github.com/virtuanista/gamehub) | Local workspace to produce a complete video game. | [Details](https://virtuanista.github.io/en/#gamehub) |
 | 2026&#8209;11 | [**CENIZA: Protocolo Bastión**](https://github.com/virtuanista/ceniza-protocolo-bastion) | First-person wave survival shooter. | [Details](https://virtuanista.github.io/en/#ceniza) |
 | 2026&#8209;11 | [**vxtop**](https://github.com/vxtop/vxtop) | A read-only 3D observatory of your computer. | [Details](https://virtuanista.github.io/en/#vxtop) |
 | 2026&#8209;11 | [**Retro Fantasy Shooter**](https://github.com/virtuanista/retro-fantasy-shooter) | 8-bit shoot'em up with 7 zones and 8 bosses. | [Details](https://virtuanista.github.io/en/#retro) |
 | 2026&#8209;11 | [**MYRMEX**](https://github.com/virtuanista/myrmex) | Real-time strategy with ant colonies. | [Details](https://virtuanista.github.io/en/#myrmex) |
 | 2026&#8209;11 | [**Isleta**](https://github.com/virtuanista/isleta) | Build and decorate your own island. | [Details](https://virtuanista.github.io/en/#isleta) |
 | 2026&#8209;10 | [**agent-test**](https://github.com/virtuanista/agent-test) | Autonomous web research agent without paid services. | [Details](https://virtuanista.github.io/en/#agent) |
-| 2026&#8209;09 | [**Merge PDF**](https://github.com/virtuanista/unir-pdf) | Merges several PDFs from a local page. | [Details](https://virtuanista.github.io/en/#pdf) |
 | 2026&#8209;07 | [**NEON ARENA**](https://github.com/virtuanista/neon-arena) | Real-time multiplayer 2D PvP shooter. | [Details](https://virtuanista.github.io/en/#neon) |
-| 2026&#8209;05 | [**QR generator**](https://github.com/virtuanista/qr-code) | QR codes with colours, shapes and a logo. | [Details](https://virtuanista.github.io/en/#qr) |
 | 2025&#8209;08 | [**Soniditos Desktop**](https://github.com/soniditos/soniditos-desktop) | Official Soniditos desktop client. | [Details](https://virtuanista.github.io/en/#soniditos) |
-| 2025&#8209;07 | [**Node Criteria**](https://github.com/virtuanista/node-criteria) | Explains a concept with a local model and saves it as Markdown. | [Details](https://virtuanista.github.io/en/#node-criteria) |
 | 2025&#8209;05 | [**Vector Explorer**](https://github.com/virtuanista/vector-explorer) | Extracts the embeddings of a language model and explores them in 3D. | [Details](https://virtuanista.github.io/en/#vector-explorer) |
-| 2025&#8209;04 | [**ChatGPT Walker**](https://github.com/virtuanista/chatgpt-walker) | Turns your ChatGPT export into Markdown files for Obsidian. | [Details](https://virtuanista.github.io/en/#chatgpt-walker) |
-| 2025&#8209;02 | [**Feelings Classifier**](https://github.com/virtuanista/feelings-classifier) | Classifies a text as positive or negative in a few lines. | [Details](https://virtuanista.github.io/en/#feelings) |
 | 2025&#8209;02 | [**LLMQL**](https://github.com/virtuanista/llmql) | Ask a database in Spanish or English and get the SQL query and its result. | [Details](https://virtuanista.github.io/en/#llmql) |
-| 2025&#8209;02 | [**Password generator**](https://github.com/virtuanista/password-generator) | Secure passwords in the terminal or the browser. | [Details](https://virtuanista.github.io/en/#password) |
 
 </details>
 
