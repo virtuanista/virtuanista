@@ -15,7 +15,7 @@
 
 ## Escaparate
 
-Todos los proyectos de mi equipo: **73**. Cada tarjeta es una captura real dentro de su ventana.
+Todos los proyectos de mi equipo: **75**. Cada tarjeta es una captura real dentro de su ventana.
 
 ### ● Públicos · 16
 
@@ -49,7 +49,7 @@ Pulsa una tarjeta para ver el código.
 <a href="https://github.com/mogubstudio/mogub"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-mogub-oscuro.webp"><img src="img/e-mogub-claro.webp" width="24%" alt="MOGUB: Estudio de IA local: modelos, escritorio, extensión, CLI en Rust y MCP."></picture></a>
 </p>
 
-### 🔒 Privados · 57
+### 🔒 Privados · 59
 
 Código privado. Pide acceso o más información [por LinkedIn](https://www.linkedin.com/in/pepe-alvar/).
 
@@ -153,6 +153,8 @@ Código privado. Pide acceso o más información [por LinkedIn](https://www.link
 
 <p align="center">
 <a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-roguelite-oscuro.webp"><img src="img/e-roguelite-claro.webp" width="24%" alt="Roguelite: Action roguelite RPG para navegador: combate, loot y progresión. (privado: contacta para más información)"></picture></a>
+<a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-mogubskill-oscuro.webp"><img src="img/e-mogubskill-claro.webp" width="24%" alt="Skills Mogub: Skills para Claude Code: Jaspe programa en tu web, Walktra traduce en local y Hyperlapse graba el avance. (privado: contacta para más información)"></picture></a>
+<a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-voces-oscuro.webp"><img src="img/e-voces-claro.webp" width="24%" alt="Laboratorio de voces: Laboratorio local de voces e IA: varios modelos a la vez, agentes, atención y un transformer en 3D. (privado: contacta para más información)"></picture></a>
 </p>
 
 ## Stack
