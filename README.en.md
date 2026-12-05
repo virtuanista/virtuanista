@@ -9,7 +9,7 @@
 
 ## About me
 
-- **10 years at Quirónsalud** (Spain's largest private hospital group), moving from web to systems to BI: data models, SQL over large volumes, **PySpark ETL** and executive dashboards (KPIs for a company-wide programme that saves ~€1.5M a year).
+- **10 years in corporate data**, from web to systems to BI: data models, SQL over large volumes, **PySpark ETL** and executive dashboards (KPIs for a company-wide programme that saves ~€1.5M a year).
 - **Since 2025 I build AI systems**: text-to-SQL with local models, agents that research and summarise with sources, **MCP** servers and tooling to work with coding agents methodically (tasks, evidence, checks and deployment).
 - Looking for a **remote** role in data, analytics engineering or applied AI.
 
