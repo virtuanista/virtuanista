@@ -15,7 +15,7 @@
 
 ## Escaparate
 
-Todos los proyectos de mi equipo: **74**. Cada tarjeta es una captura real dentro de su ventana.
+Todos los proyectos de mi equipo: **73**. Cada tarjeta es una captura real dentro de su ventana.
 
 ### ● Públicos · 16
 
@@ -49,7 +49,7 @@ Pulsa una tarjeta para ver el código.
 <a href="https://github.com/mogubstudio/mogub"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-mogub-oscuro.webp"><img src="img/e-mogub-claro.webp" width="24%" alt="MOGUB: Estudio de IA local: modelos, escritorio, extensión, CLI en Rust y MCP."></picture></a>
 </p>
 
-### 🔒 Privados · 58
+### 🔒 Privados · 57
 
 Código privado. Pide acceso o más información [por LinkedIn](https://www.linkedin.com/in/pepe-alvar/).
 
@@ -138,21 +138,20 @@ Código privado. Pide acceso o más información [por LinkedIn](https://www.link
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-sos-oscuro.webp"><img src="img/e-sos-claro.webp" width="24%" alt="GRAVEWAVE: Shooter 3D en WebGL2 de oleadas, con lanzador de minijuegos. (privado: contacta para más información)"></picture></a>
 <a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-rito-oscuro.webp"><img src="img/e-rito-claro.webp" width="24%" alt="RITO: Duelo MOBA 1v1 en pixel art, online. (privado: contacta para más información)"></picture></a>
 <a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-casino-oscuro.webp"><img src="img/e-casino-claro.webp" width="24%" alt="Casino Offline: 15 juegos de casino con motores propios y 151 tests, sin conexión. (privado: contacta para más información)"></picture></a>
 <a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-grimorio-oscuro.webp"><img src="img/e-grimorio-claro.webp" width="24%" alt="Grimorio: Lanza hechizos trazando runas en el aire, en una cripta. three.js. (privado: contacta para más información)"></picture></a>
+<a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-inmybrain-oscuro.webp"><img src="img/e-inmybrain-claro.webp" width="24%" alt="In My Brain: Vive la misma mañana desde la mente de 34 cosas de una cocina. (privado: contacta para más información)"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-inmybrain-oscuro.webp"><img src="img/e-inmybrain-claro.webp" width="24%" alt="In My Brain: Vive la misma mañana desde la mente de 34 cosas de una cocina. (privado: contacta para más información)"></picture></a>
 <a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-fantasy1-oscuro.webp"><img src="img/e-fantasy1-claro.webp" width="24%" alt="Hilos de Estrella: Plataformas pixel art con ecos que recuperar. (privado: contacta para más información)"></picture></a>
 <a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-fantasy2-oscuro.webp"><img src="img/e-fantasy2-claro.webp" width="24%" alt="El Último Santuario: RPG de acción cenital con combate de timing (Phaser 3 y Tiled). (privado: contacta para más información)"></picture></a>
 <a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-parallax-oscuro.webp"><img src="img/e-parallax-claro.webp" width="24%" alt="Musgoluz: Plataformas con parallax: la senda del mago azul. (privado: contacta para más información)"></picture></a>
+<a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-gato-oscuro.webp"><img src="img/e-gato-claro.webp" width="24%" alt="Gato Callejero: Un gato ex-agente busca a los 4 agentes del C.A.P. escondidos por el barrio. (privado: contacta para más información)"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-gato-oscuro.webp"><img src="img/e-gato-claro.webp" width="24%" alt="Gato Callejero: Un gato ex-agente busca a los 4 agentes del C.A.P. escondidos por el barrio. (privado: contacta para más información)"></picture></a>
 <a href="https://www.linkedin.com/in/pepe-alvar/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-roguelite-oscuro.webp"><img src="img/e-roguelite-claro.webp" width="24%" alt="Roguelite: Action roguelite RPG para navegador: combate, loot y progresión. (privado: contacta para más información)"></picture></a>
 </p>
 
