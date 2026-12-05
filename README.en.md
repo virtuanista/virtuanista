@@ -1,6 +1,6 @@
 <p align="center"><sub><a href="README.md">Español</a> · <b>English</b></sub></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/cabecera-oscuro-en.webp"><img src="img/cabecera-claro-en.webp" width="100%" alt="Pepe Alvar · Data & AI Engineer · Madrid, remote"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/v2-cabecera-oscuro-en.webp"><img src="img/v2-cabecera-claro-en.webp" width="100%" alt="Pepe Alvar · Data & AI Engineer · Madrid, remote"></picture></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/pepe-alvar/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pepe_Alvar-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -16,18 +16,18 @@
 ## Featured projects
 
 <p align="center">
-<a href="https://github.com/virtuanista/llmql"><picture><source media="(prefers-color-scheme: dark)" srcset="img/llmql-oscuro-en.webp"><img src="img/llmql-claro-en.webp" width="48%" alt="LLMQL: text-to-SQL with a local model"></picture></a>
-<a href="https://virtuanista.github.io/data-miner/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/dataminer-oscuro-en.webp"><img src="img/dataminer-claro-en.webp" width="48%" alt="DataMiner: search and extraction across 45 sources"></picture></a>
+<a href="https://github.com/virtuanista/llmql"><picture><source media="(prefers-color-scheme: dark)" srcset="img/v2-llmql-oscuro-en.webp"><img src="img/v2-llmql-claro-en.webp" width="48%" alt="LLMQL: text-to-SQL with a local model"></picture></a>
+<a href="https://virtuanista.github.io/data-miner/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/v2-dataminer-oscuro-en.webp"><img src="img/v2-dataminer-claro-en.webp" width="48%" alt="DataMiner: search and extraction across 45 sources"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/virtuanista/agent-test"><picture><source media="(prefers-color-scheme: dark)" srcset="img/agent-oscuro-en.webp"><img src="img/agent-claro-en.webp" width="48%" alt="agent-test: autonomous web research agent"></picture></a>
-<a href="https://virtuanista.github.io/knowledge-atlas/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/atlas-oscuro-en.webp"><img src="img/atlas-claro-en.webp" width="48%" alt="Knowledge Atlas: six graphs with 5,958 sources"></picture></a>
+<a href="https://github.com/virtuanista/agent-test"><picture><source media="(prefers-color-scheme: dark)" srcset="img/v2-agent-oscuro-en.webp"><img src="img/v2-agent-claro-en.webp" width="48%" alt="agent-test: autonomous web research agent"></picture></a>
+<a href="https://virtuanista.github.io/knowledge-atlas/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/v2-atlas-oscuro-en.webp"><img src="img/v2-atlas-claro-en.webp" width="48%" alt="Knowledge Atlas: six graphs with 5,958 sources"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://vxtop.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/vxtop-oscuro-en.webp"><img src="img/vxtop-claro-en.webp" width="48%" alt="vxtop: 3D computer observatory with MCP"></picture></a>
-<a href="https://vxtop.github.io/prisma/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/prisma-oscuro-en.webp"><img src="img/prisma-claro-en.webp" width="48%" alt="Prisma: Claude in a 3D space"></picture></a>
+<a href="https://vxtop.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/v2-vxtop-oscuro-en.webp"><img src="img/v2-vxtop-claro-en.webp" width="48%" alt="vxtop: 3D computer observatory with MCP"></picture></a>
+<a href="https://vxtop.github.io/prisma/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/v2-prisma-oscuro-en.webp"><img src="img/v2-prisma-claro-en.webp" width="48%" alt="Prisma: Claude in a 3D space"></picture></a>
 </p>
 
 <details>
