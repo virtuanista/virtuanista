@@ -11,7 +11,7 @@
 
 - **10 años en datos corporativos**, de la web a sistemas y a BI: modelos de datos, SQL sobre grandes volúmenes, **ETL con PySpark** y cuadros de mando para dirección (los KPIs de un programa corporativo que ahorra ~1,5 M€ al año).
 - **Desde 2025 construyo sistemas con IA**: texto a SQL con modelos locales, agentes que investigan con fuentes, servidores **MCP** y herramientas para trabajar con agentes de código con método (tareas, evidencias, comprobaciones y despliegue).
-- Busco un puesto **en remoto** de datos, analytics engineering o IA aplicada.
+- Escucho ofertas **en remoto** de datos, analytics engineering o IA aplicada.
 
 ## Escaparate
 
