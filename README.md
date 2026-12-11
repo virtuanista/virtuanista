@@ -41,152 +41,50 @@ Seis proyectos contados a fondo: qué problema resuelven, cómo están hechos y 
 
 <p align="center"><a href="https://virtuanista.github.io/#trayectoria"><img src="img/n-trayectoria-es.webp" width="100%" alt="2025: Creador de MOGUB (producto propio) · 2019: Analista de Datos (BI y Estrategia) · 2015: Especialista en TI y contenidos web"></a></p>
 
+## Código abierto
+
+16 proyectos con el código a la vista. Pulsa una tarjeta para abrir su repositorio.
+
+<p align="center">
+<a href="https://github.com/mogubstudio/mogub"><img src="img/n-pub-mogub-es.webp" width="24%" alt="MOGUB: Estudio de IA local: modelos, escritorio, extensión, CLI en Rust y MCP."></a>
+<a href="https://github.com/vxtop/prisma"><img src="img/n-pub-prisma-es.webp" width="24%" alt="Prisma: Habla y trabaja con Claude en un espacio 3D donde las carpetas son cubos."></a>
+<a href="https://github.com/virtuanista/vision"><img src="img/n-pub-vision-es.webp" width="24%" alt="VISION: Interfaces hechas solo de puntos gaussianos, con estudio y versión Pro."></a>
+<a href="https://github.com/virtuanista/parkour-template"><img src="img/n-pub-parkour-es.webp" width="24%" alt="Parkour Template: Plantilla abierta de parkour en 3.ª persona: vault, cornisas y wall run."></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/virtuanista/data-miner"><img src="img/n-pub-dataminer-es.webp" width="24%" alt="DataMiner: Una araña por búsqueda: 45 fuentes, contenido en Markdown y ficheros descargados."></a>
+<a href="https://github.com/virtuanista/knowledge-atlas"><img src="img/n-pub-atlas-es.webp" width="24%" alt="Knowledge Atlas: Seis grafos fractales con 5.958 fuentes: OSINT, IA, datasets y estándares."></a>
+<a href="https://github.com/virtuanista/agent-test"><img src="img/n-pub-agent-es.webp" width="24%" alt="agent-test: Agente de investigación web autónomo con cualquier LLM compatible con OpenAI."></a>
+<a href="https://github.com/virtuanista/neon-arena"><img src="img/n-pub-neon-es.webp" width="24%" alt="NEON ARENA: Shooter PvP en tiempo real: servidor autoritativo, predicción y bots."></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/virtuanista/ceniza-protocolo-bastion"><img src="img/n-pub-ceniza-es.webp" width="24%" alt="CENIZA: FPS de oleadas con cooperativo online; arte y sonido procedurales."></a>
+<a href="https://github.com/virtuanista/myrmex"><img src="img/n-pub-myrmex-es.webp" width="24%" alt="MYRMEX: RTS de hormigas: excava, cría castas e investiga. Todo procedural."></a>
+<a href="https://github.com/virtuanista/isleta"><img src="img/n-pub-isleta-es.webp" width="24%" alt="Isleta: Construye y decora tu isla; gráficos y sonido generados por código."></a>
+<a href="https://github.com/virtuanista/retro-fantasy-shooter"><img src="img/n-pub-retro-es.webp" width="24%" alt="Retro Fantasy Shooter: Shoot&#x27;em up de 8 bits con 7 zonas y 8 jefes, sin dependencias."></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/vxtop/vxtop"><img src="img/n-pub-vxtop-es.webp" width="24%" alt="vxtop: Observatorio 3D de tu equipo, de solo lectura, abierto a agentes por MCP."></a>
+<a href="https://github.com/soniditos/soniditos-desktop"><img src="img/n-pub-sondesk-es.webp" width="24%" alt="Soniditos Desktop: Cliente de escritorio de Soniditos con actualización automática y Discord."></a>
+<a href="https://github.com/virtuanista/vector-explorer"><img src="img/n-pub-vector-es.webp" width="24%" alt="Vector Explorer: Extrae los embeddings de un modelo de lenguaje y los explora en 3D."></a>
+<a href="https://github.com/virtuanista/llmql"><img src="img/n-pub-llmql-es.webp" width="24%" alt="LLMQL: Pregunta a tu base de datos en lenguaje natural: SQL de solo lectura y auditado."></a>
+</p>
+
 ## Escaparate
 
-Todos los proyectos de mi equipo: **75**. Cada tarjeta es una captura real dentro de su ventana.
+Los 75 proyectos, públicos y privados, están en la web: cada uno con su ficha, filtros por categoría y buscador.
 
-### ● Públicos · 16
-
-Pulsa una tarjeta para ver el código.
-
-<p align="center">
-<a href="https://github.com/mogubstudio/mogub"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-mogub-oscuro.webp"><img src="img/e-mogub-claro.webp" width="24%" alt="MOGUB: Estudio de IA local: modelos, escritorio, extensión, CLI en Rust y MCP."></picture></a>
-<a href="https://github.com/vxtop/prisma"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-prisma-oscuro.webp"><img src="img/e-prisma-claro.webp" width="24%" alt="Prisma: Habla y trabaja con Claude en un espacio 3D donde las carpetas son cubos."></picture></a>
-<a href="https://github.com/virtuanista/vision"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-vision-oscuro.webp"><img src="img/e-vision-claro.webp" width="24%" alt="VISION: Interfaces hechas solo de puntos gaussianos, con estudio y versión Pro."></picture></a>
-<a href="https://github.com/virtuanista/parkour-template"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-parkour-oscuro.webp"><img src="img/e-parkour-claro.webp" width="24%" alt="Parkour Template: Plantilla abierta de parkour en 3.ª persona: vault, cornisas y wall run."></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/virtuanista/data-miner"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-dataminer-oscuro.webp"><img src="img/e-dataminer-claro.webp" width="24%" alt="DataMiner: Una araña por búsqueda: 45 fuentes, contenido en Markdown y ficheros descargados."></picture></a>
-<a href="https://github.com/virtuanista/knowledge-atlas"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-atlas-oscuro.webp"><img src="img/e-atlas-claro.webp" width="24%" alt="Knowledge Atlas: Seis grafos fractales con 5.958 fuentes: OSINT, IA, datasets y estándares."></picture></a>
-<a href="https://github.com/virtuanista/agent-test"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-agent-oscuro.webp"><img src="img/e-agent-claro.webp" width="24%" alt="agent-test: Agente de investigación web autónomo con cualquier LLM compatible con OpenAI."></picture></a>
-<a href="https://github.com/virtuanista/neon-arena"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-neon-oscuro.webp"><img src="img/e-neon-claro.webp" width="24%" alt="NEON ARENA: Shooter PvP en tiempo real: servidor autoritativo, predicción y bots."></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/virtuanista/ceniza-protocolo-bastion"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-ceniza-oscuro.webp"><img src="img/e-ceniza-claro.webp" width="24%" alt="CENIZA: FPS de oleadas con cooperativo online; arte y sonido procedurales."></picture></a>
-<a href="https://github.com/virtuanista/myrmex"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-myrmex-oscuro.webp"><img src="img/e-myrmex-claro.webp" width="24%" alt="MYRMEX: RTS de hormigas: excava, cría castas e investiga. Todo procedural."></picture></a>
-<a href="https://github.com/virtuanista/isleta"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-isleta-oscuro.webp"><img src="img/e-isleta-claro.webp" width="24%" alt="Isleta: Construye y decora tu isla; gráficos y sonido generados por código."></picture></a>
-<a href="https://github.com/virtuanista/retro-fantasy-shooter"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-retro-oscuro.webp"><img src="img/e-retro-claro.webp" width="24%" alt="Retro Fantasy Shooter: Shoot&#x27;em up de 8 bits con 7 zonas y 8 jefes, sin dependencias."></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/vxtop/vxtop"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-vxtop-oscuro.webp"><img src="img/e-vxtop-claro.webp" width="24%" alt="vxtop: Observatorio 3D de tu equipo, de solo lectura, abierto a agentes por MCP."></picture></a>
-<a href="https://github.com/soniditos/soniditos-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-sondesk-oscuro.webp"><img src="img/e-sondesk-claro.webp" width="24%" alt="Soniditos Desktop: Cliente de escritorio de Soniditos con actualización automática y Discord."></picture></a>
-<a href="https://github.com/virtuanista/vector-explorer"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-vector-oscuro.webp"><img src="img/e-vector-claro.webp" width="24%" alt="Vector Explorer: Extrae los embeddings de un modelo de lenguaje y los explora en 3D."></picture></a>
-<a href="https://github.com/virtuanista/llmql"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-llmql-oscuro.webp"><img src="img/e-llmql-claro.webp" width="24%" alt="LLMQL: Pregunta a tu base de datos en lenguaje natural: SQL de solo lectura y auditado."></picture></a>
-</p>
-
-### 🔒 Privados · 59
-
-El código es privado. Pulsa una tarjeta para ver su ficha en [el portafolio](https://virtuanista.github.io/escaparate/); para pedir acceso, escríbeme [por LinkedIn](https://www.linkedin.com/in/pepe-alvar/).
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/ecos/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-ecos-oscuro.webp"><img src="img/e-ecos-claro.webp" width="24%" alt="ECOS: Memoria local de tus conversaciones con IA: busca, mide costes y pregunta. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/pagora/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-pagora-oscuro.webp"><img src="img/e-pagora-claro.webp" width="24%" alt="Pagora: Pasarela de pagos en Bitcoin sin custodia, escrita en Rust. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/teknimal/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-teknimal-oscuro.webp"><img src="img/e-teknimal-claro.webp" width="24%" alt="TEKNIMAL: Tienda de ropa con QR editable (TOTP) y pago con Bizum (Redsys). (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/amatista/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-amatista-oscuro.webp"><img src="img/e-amatista-claro.webp" width="24%" alt="Amatista: Un coro que se dirige con las manos ante la cámara (TensorFlow.js). (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/voces/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-voces-oscuro.webp"><img src="img/e-voces-claro.webp" width="24%" alt="Laboratorio de voces: Laboratorio local de voces e IA: varios modelos a la vez, agentes, atención y un transformer en 3D. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/mogubcli/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-mogubcli-oscuro.webp"><img src="img/e-mogubcli-claro.webp" width="24%" alt="Mogub CLI: Terminal con asistente en Rust: Claude, Ollama y servidores OpenAI. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/sonstudio/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-sonstudio-oscuro.webp"><img src="img/e-sonstudio-claro.webp" width="24%" alt="Soniditos Estudio: DAW en el navegador con IA para crear y remasterizar canciones. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/plato/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-plato-oscuro.webp"><img src="img/e-plato-claro.webp" width="24%" alt="Plató: Tu canal de YouTube en piloto automático: crea, programa, publica y emite. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/salt/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-salt-oscuro.webp"><img src="img/e-salt-claro.webp" width="24%" alt="SALTPETER: Motor en Rust + wgpu que se programa hablando con Claude desde el juego. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/mogubskill/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-mogubskill-oscuro.webp"><img src="img/e-mogubskill-claro.webp" width="24%" alt="Skills Mogub: Skills para Claude Code: Jaspe programa en tu web, Walktra traduce en local y Hyperlapse graba el avance. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/pdf/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-pdf-oscuro.webp"><img src="img/e-pdf-claro.webp" width="24%" alt="Unir PDF: Une varios PDF en uno desde una página local, sin subir nada. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/qr/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-qr-oscuro.webp"><img src="img/e-qr-claro.webp" width="24%" alt="QR Code: Códigos QR personalizados en el navegador: colores, formas, logo, PNG y SVG. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/salitre/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-salitre-oscuro.webp"><img src="img/e-salitre-claro.webp" width="24%" alt="SALITRE: Mundo abierto en 3.ª persona en un barrio mediterráneo. Rust + Vulkan. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/3df/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-3df-oscuro.webp"><img src="img/e-3df-claro.webp" width="24%" alt="3DF Forge: Assets de juego con IA: imagen, Gaussian Splat y GLB PBR en tu GPU. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/grimorio/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-grimorio-oscuro.webp"><img src="img/e-grimorio-claro.webp" width="24%" alt="Grimorio: Lanza hechizos trazando runas en el aire, en una cripta. three.js. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/videopipe/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-videopipe-oscuro.webp"><img src="img/e-videopipe-claro.webp" width="24%" alt="VIDEOPIPE Studio: Vídeos cortos listos para publicar: guion con IA, voz, subtítulos y portada. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/gaussians/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-gaussians-oscuro.webp"><img src="img/e-gaussians-claro.webp" width="24%" alt="Gaussians: Tu equipo entero como gaussianas: seis lentes, en C++ y Direct3D 11. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/pandora/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-pandora-oscuro.webp"><img src="img/e-pandora-claro.webp" width="24%" alt="PANDORA: Imagen y vídeo con IA en local y sin internet, en una sola interfaz. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/forja/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-forja-oscuro.webp"><img src="img/e-forja-claro.webp" width="24%" alt="FORJA: De una imagen a una pieza 3D .glb para juego en 3–4 minutos, en local. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/restauracion/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-restauracion-oscuro.webp"><img src="img/e-restauracion-claro.webp" width="24%" alt="Restauración WebGL: Restauración de un juego WebGL, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/gamehub/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-gamehub-oscuro.webp"><img src="img/e-gamehub-claro.webp" width="24%" alt="GameHub: Espacio de trabajo local para producir un videojuego completo. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/feelings/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-feelings-oscuro.webp"><img src="img/e-feelings-claro.webp" width="24%" alt="Feelings Classifier: Clasificador de sentimientos en pocas líneas con Transformers. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/easytoil/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-easytoil-oscuro.webp"><img src="img/e-easytoil-claro.webp" width="24%" alt="EASYTOIL: Construcción mecánica y supervivencia con físicas reales (three.js + Rapier). (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/rito/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-rito-oscuro.webp"><img src="img/e-rito-claro.webp" width="24%" alt="RITO: Duelo 1v1 en pixel art, online, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/inmybrain/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-inmybrain-oscuro.webp"><img src="img/e-inmybrain-claro.webp" width="24%" alt="In My Brain: Vive la misma mañana desde la mente de 34 cosas de una cocina. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/gato/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-gato-oscuro.webp"><img src="img/e-gato-claro.webp" width="24%" alt="Gato Callejero: Un gato busca a 4 agentes escondidos por el barrio. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/assetopia/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-assetopia-oscuro.webp"><img src="img/e-assetopia-claro.webp" width="24%" alt="ASSETOPÍA: Catálogo local de assets para juegos con panel, API y OpenAPI. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/sandbox/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-sandbox-oscuro.webp"><img src="img/e-sandbox-claro.webp" width="24%" alt="Horizonte: Sandbox 3D con editor, cámara libre y gizmos (Electron + three.js). (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/fantasy2/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-fantasy2-oscuro.webp"><img src="img/e-fantasy2-claro.webp" width="24%" alt="El Último Santuario: RPG de acción cenital con combate de timing (Phaser 3 y Tiled). (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/fantasy1/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-fantasy1-oscuro.webp"><img src="img/e-fantasy1-claro.webp" width="24%" alt="Hilos de Estrella: Plataformas pixel art con ecos que recuperar. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/parallax/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-parallax-oscuro.webp"><img src="img/e-parallax-claro.webp" width="24%" alt="Musgoluz: Plataformas con parallax: la senda del mago azul. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/roguelite/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-roguelite-oscuro.webp"><img src="img/e-roguelite-claro.webp" width="24%" alt="Roguelite: Action roguelite RPG para navegador: combate, loot y progresión. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/rea/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-rea-oscuro.webp"><img src="img/e-rea-claro.webp" width="24%" alt="REA · herramientas: Conversión de assets 3D y audio a gran escala, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/mesa/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-mesa-oscuro.webp"><img src="img/e-mesa-claro.webp" width="24%" alt="Juegos de mesa: Juegos de cartas y mesa con motores propios y 151 tests. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/vgen/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-vgen-oscuro.webp"><img src="img/e-vgen-claro.webp" width="24%" alt="Video Generator: Vídeos verticales con Remotion a partir de audios: tinta, acuarela y subtítulos. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/atlasf/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-atlasf-oscuro.webp"><img src="img/e-atlasf-claro.webp" width="24%" alt="Atlas de fantasía: Atlas web de regiones y mapas con Next.js y DuckDB, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/anima/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-anima-oscuro.webp"><img src="img/e-anima-claro.webp" width="24%" alt="Ánima: Visor de criaturas 3D animadas con exportación a GLB, FBX y GIF. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/rpg3d/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-rpg3d-oscuro.webp"><img src="img/e-rpg3d-claro.webp" width="24%" alt="RPG 3D web: Juego web 3D de rol de acción, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/ytmap/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-ytmap-oscuro.webp"><img src="img/e-ytmap-claro.webp" width="24%" alt="Transcript Atlas: Busca vídeos, los puntúa, los transcribe y los mapea por conceptos. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/crm/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-crm-oscuro.webp"><img src="img/e-crm-claro.webp" width="24%" alt="CRM local: CRM de personas en Python y DuckDB: duplicados, etiquetas y exportación. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/sonios/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-sonios-oscuro.webp"><img src="img/e-sonios-claro.webp" width="24%" alt="Soniditos iOS: App de iOS en Flutter con audio en segundo plano y controles nativos. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/sonweb/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-sonweb-oscuro.webp"><img src="img/e-sonweb-claro.webp" width="24%" alt="Soniditos: Plataforma de música en streaming: Laravel, React, Stripe y PayPal. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/sonandroid/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-sonandroid-oscuro.webp"><img src="img/e-sonandroid-claro.webp" width="24%" alt="Soniditos Android: App de Android en Java para la plataforma Soniditos. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/ollamat/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-ollamat-oscuro.webp"><img src="img/e-ollamat-claro.webp" width="24%" alt="Ollama Tunner: Interfaz Gradio para crear modelos de Ollama con tu prompt y parámetros. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/discordm/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-discordm-oscuro.webp"><img src="img/e-discordm-claro.webp" width="24%" alt="Discord Media: Sube los vídeos de una carpeta a un webhook de Discord. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/autopost/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-autopost-oscuro.webp"><img src="img/e-autopost-claro.webp" width="24%" alt="Post Generator: Genera publicaciones de LinkedIn con IA a partir de una noticia. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/bip39/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-bip39-oscuro.webp"><img src="img/e-bip39-claro.webp" width="24%" alt="BIP39 Wordlists: Listas de palabras BIP39 en varios idiomas para frases semilla. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/3dassets/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-3dassets-oscuro.webp"><img src="img/e-3dassets-claro.webp" width="24%" alt="3D Assets: Genera modelos 3D desde imágenes o texto (Next.js + Rodin). (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/n8n/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-n8n-oscuro.webp"><img src="img/e-n8n-claro.webp" width="24%" alt="n8n Extract: Descarga y organiza más de 3.600 workflows públicos de n8n. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/nodecrit/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-nodecrit-oscuro.webp"><img src="img/e-nodecrit-claro.webp" width="24%" alt="node-criteria: Explica cualquier concepto con un modelo local y lo guarda en Markdown. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/imggen/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-imggen-oscuro.webp"><img src="img/e-imggen-claro.webp" width="24%" alt="Image Generator: Imágenes con frases para redes: recorte, oscurecido, tipografía y logo. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/documentos/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-documentos-oscuro.webp"><img src="img/e-documentos-claro.webp" width="24%" alt="Gestor de documentos: Utilidad para organizar enlaces de documentos, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/chatgptw/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-chatgptw-oscuro.webp"><img src="img/e-chatgptw-claro.webp" width="24%" alt="ChatGPT Walker: Convierte tu exportación de ChatGPT en Markdown para Obsidian. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/archivo/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-archivo-oscuro.webp"><img src="img/e-archivo-claro.webp" width="24%" alt="Archivo de vídeo: Utilidad para archivar vídeos, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/trading/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-trading-oscuro.webp"><img src="img/e-trading-claro.webp" width="24%" alt="Trading Bot: Bot de trading algorítmico con gestión de riesgo, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/modex/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-modex-oscuro.webp"><img src="img/e-modex-claro.webp" width="24%" alt="Modex Chat: Interfaz de chat para la IA de Modealo con Markdown e historial local. (código privado: abre su ficha)"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://virtuanista.github.io/p/leads/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-leads-oscuro.webp"><img src="img/e-leads-claro.webp" width="24%" alt="Leads Finder: Herramienta de prospección comercial, trabajo a medida. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/catalogos/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-catalogos-oscuro.webp"><img src="img/e-catalogos-claro.webp" width="24%" alt="Importador de catálogos: Importa catálogos musicales a una plataforma de streaming. (código privado: abre su ficha)"></picture></a>
-<a href="https://virtuanista.github.io/p/password/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-password-oscuro.webp"><img src="img/e-password-claro.webp" width="24%" alt="Password Generator: Contraseñas seguras desde la terminal con el generador criptográfico. (código privado: abre su ficha)"></picture></a>
-</p>
+<p align="center"><a href="https://virtuanista.github.io/escaparate/"><img src="img/n-todo-es.webp" width="100%" alt="75 proyectos · Ver el escaparate"></a></p>
 
 ## Stack
 
 <p align="center"><img src="img/n-stack-es.webp" width="100%" alt="Datos: SQL, MySQL, PySpark, Pandas, SQLite FTS5, MicroStrategy, Power BI, Modelado dimensional · IA: Ollama, llama.cpp, MCP, Claude Code, Embeddings, Whisper · Desarrollo: Python, Rust, Tauri, JavaScript, TypeScript, Node.js, React, Laravel, Docker, Git · Gráficos: WebGL, three.js, TensorFlow.js, MediaPipe"></p>
 
-<p align="center"><sub><a href="https://virtuanista.github.io/">virtuanista.github.io</a> · <a href="https://mogub.app">mogub.app</a> · Hecho con los Mogubs</sub></p>
+<p align="center"><a href="https://virtuanista.github.io/"><img src="img/n-pie-es.webp" width="70%" alt="Los orbes de los Mogubs y un gatito sobre una línea"></a></p>
+
+<p align="center"><a href="https://virtuanista.github.io/">Portafolio</a> · <a href="https://virtuanista.github.io/escaparate/">Escaparate</a> · <a href="https://virtuanista.github.io/ahora/">Ahora</a> · <a href="https://www.linkedin.com/in/pepe-alvar/">LinkedIn</a> · <a href="https://mogub.app">mogub.app</a></p>
+
+<p align="center"><sub>© 2026 Pepe Alvar · Los Mogubs viven en <a href="https://mogub.app">mogub.app</a></sub></p>
