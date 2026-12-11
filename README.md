@@ -1,6 +1,6 @@
 <p align="center"><sub><b>Español</b> · <a href="README.en.md">English</a></sub></p>
 
-<p align="center"><a href="https://virtuanista.github.io/"><img src="img/n-cabecera-es.webp" width="100%" alt="Pepe Alvar · Pepe Alvar, datos e IA con agentes. Construyo MOGUB, un estudio de IA local, y lo construyo trabajando con agentes."></a></p>
+<p align="center"><a href="https://virtuanista.github.io/"><img src="img/n-cabecera-es.webp" width="100%" alt="Pepe Alvar · Pepe Alvar, datos e IA con agentes. Construyo MOGUB, un estudio de IA local, con agentes de código como equipo."></a></p>
 
 <p align="center">
 <a href="https://virtuanista.github.io/"><img src="img/n-b-port-es.webp" height="48" alt="Portafolio"></a>
