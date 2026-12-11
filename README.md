@@ -12,11 +12,11 @@
 
 **De los datos de una gran empresa a un estudio de IA propio.**
 
-Soy Pepe Alvar, de Madrid. Pasé diez años en datos corporativos: empecé con portales web, seguí con sistemas y bases de datos y terminé en BI, con modelos de datos, SQL sobre grandes volúmenes, pipelines ETL con PySpark y cuadros de mando para dirección.
+Soy Pepe Alvar, de Madrid. Pasé diez años en una gran empresa de más de 30.000 empleados: empecé con portales web, seguí con sistemas y bases de datos y terminé en BI, con modelos de datos, SQL sobre grandes volúmenes, pipelines ETL con PySpark y cuadros de mando para dirección.
 
-Desde 2025 aplico esa base a los modelos de lenguaje. Texto a SQL con modelos locales, servidores MCP, agentes que investigan con fuentes y, sobre todo, MOGUB: un estudio de IA para Windows que diseño, programo, publico y vendo yo solo.
+Desde 2025 aplico esa base a los modelos de lenguaje. Texto a SQL con modelos locales, servidores MCP, agentes que investigan con fuentes y, sobre todo, MOGUB: un estudio de IA para Windows que he llevado yo solo de la idea a la venta (diseño, código, publicación y cobro).
 
-Trabajo con agentes de código todos los días, y por eso me obsesiona que todo se pueda comprobar: usuarios de solo lectura, registros, pruebas automáticas, evidencias en cada tarea y nada marcado como hecho sin haberlo visto funcionar.
+Ahora busco un puesto 100 % remoto en datos o en IA orientada a datos, donde sumar las dos cosas: el rigor del BI corporativo y la soltura con agentes.
 
 ## Casos
 
@@ -39,7 +39,7 @@ Seis proyectos contados a fondo: qué problema resuelven, cómo están hechos y 
 
 ## Trayectoria
 
-<p align="center"><a href="https://virtuanista.github.io/#trayectoria"><img src="img/n-trayectoria-es.webp" width="100%" alt="2025: Producto propio con IA · 2019: Analista de Datos (BI y Estrategia) · 2015: De la web a los sistemas"></a></p>
+<p align="center"><a href="https://virtuanista.github.io/#trayectoria"><img src="img/n-trayectoria-es.webp" width="100%" alt="2025: Creador de MOGUB (producto propio) · 2019: Analista de Datos (BI y Estrategia) · 2015: Especialista en TI y contenidos web"></a></p>
 
 ## Escaparate
 
@@ -187,6 +187,6 @@ El código es privado. Pulsa una tarjeta para ver su ficha en [el portafolio](ht
 
 ## Stack
 
-<p align="center"><img src="img/n-stack-es.webp" width="100%" alt="Datos: SQL, MySQL, PySpark, SQLite FTS5, MicroStrategy, Modelado dimensional · IA: Ollama, llama.cpp, MCP, Claude Code, Embeddings, Whisper · Desarrollo: Python, Rust, Tauri, JavaScript, Node.js, React, Laravel · Gráficos: WebGL, three.js, TensorFlow.js, MediaPipe"></p>
+<p align="center"><img src="img/n-stack-es.webp" width="100%" alt="Datos: SQL, MySQL, PySpark, Pandas, SQLite FTS5, MicroStrategy, Power BI, Modelado dimensional · IA: Ollama, llama.cpp, MCP, Claude Code, Embeddings, Whisper · Desarrollo: Python, Rust, Tauri, JavaScript, TypeScript, Node.js, React, Laravel, Docker, Git · Gráficos: WebGL, three.js, TensorFlow.js, MediaPipe"></p>
 
 <p align="center"><sub><a href="https://virtuanista.github.io/">virtuanista.github.io</a> · <a href="https://mogub.app">mogub.app</a> · Hecho con los Mogubs</sub></p>

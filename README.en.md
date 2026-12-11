@@ -12,11 +12,11 @@
 
 **From the data of a large company to an AI studio of my own.**
 
-I am Pepe Alvar, from Madrid. I spent ten years in corporate data: I started with web portals, moved on to systems and databases and ended up in BI, with data models, SQL over large volumes, ETL pipelines with PySpark and dashboards for management.
+I am Pepe Alvar, from Madrid. I spent ten years at a company of more than 30,000 employees: I started with web portals, moved on to systems and databases and ended up in BI, with data models, SQL over large volumes, ETL pipelines with PySpark and dashboards for management.
 
-Since 2025 I apply that base to language models. Text-to-SQL with local models, MCP servers, agents that research with sources and, above all, MOGUB: an AI studio for Windows that I design, code, publish and sell on my own.
+Since 2025 I apply that base to language models. Text-to-SQL with local models, MCP servers, agents that research with sources and, above all, MOGUB: an AI studio for Windows that I took on my own from idea to sale (design, code, release and billing).
 
-I work with coding agents every day, which is why I am obsessed with everything being checkable: read-only users, logs, automated tests, evidence in every task and nothing marked as done without having seen it work.
+Now I am looking for a 100% remote role in data or data-focused AI, where I can bring both together: the rigour of corporate BI and fluency with agents.
 
 ## Case studies
 
@@ -39,7 +39,7 @@ Six projects told in depth: the problem, how they are built and what I learned.
 
 ## Career
 
-<p align="center"><a href="https://virtuanista.github.io/en/#trayectoria"><img src="img/n-trayectoria-en.webp" width="100%" alt="2025: Own product with AI · 2019: Data Analyst (BI and Strategy) · 2015: From the web to systems"></a></p>
+<p align="center"><a href="https://virtuanista.github.io/en/#trayectoria"><img src="img/n-trayectoria-en.webp" width="100%" alt="2025: Creator of MOGUB (own product) · 2019: Data Analyst (BI and Strategy) · 2015: IT specialist and web content"></a></p>
 
 ## Showcase
 
@@ -187,6 +187,6 @@ The code is private. Click a card to open its page in [the portfolio](https://vi
 
 ## Stack
 
-<p align="center"><img src="img/n-stack-en.webp" width="100%" alt="Data: SQL, MySQL, PySpark, SQLite FTS5, MicroStrategy, Dimensional modelling · AI: Ollama, llama.cpp, MCP, Claude Code, Embeddings, Whisper · Development: Python, Rust, Tauri, JavaScript, Node.js, React, Laravel · Graphics: WebGL, three.js, TensorFlow.js, MediaPipe"></p>
+<p align="center"><img src="img/n-stack-en.webp" width="100%" alt="Data: SQL, MySQL, PySpark, Pandas, SQLite FTS5, MicroStrategy, Power BI, Dimensional modelling · AI: Ollama, llama.cpp, MCP, Claude Code, Embeddings, Whisper · Development: Python, Rust, Tauri, JavaScript, TypeScript, Node.js, React, Laravel, Docker, Git · Graphics: WebGL, three.js, TensorFlow.js, MediaPipe"></p>
 
 <p align="center"><sub><a href="https://virtuanista.github.io/en/">virtuanista.github.io</a> · <a href="https://mogub.app">mogub.app</a> · Made with the Mogubs</sub></p>
