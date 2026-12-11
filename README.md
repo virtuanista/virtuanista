@@ -1,17 +1,45 @@
 <p align="center"><sub><b>Español</b> · <a href="README.en.md">English</a></sub></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/cabecera-v2-oscuro.webp"><img src="img/cabecera-v2-claro.webp" width="100%" alt="Pepe Alvar · Data & AI Engineer · Madrid, en remoto"></picture></p>
+<p align="center"><a href="https://virtuanista.github.io/"><img src="img/n-cabecera-es.webp" width="100%" alt="Pepe Alvar · Pepe Alvar, datos e IA con agentes. Construyo MOGUB, un estudio de IA local, y lo construyo trabajando con agentes."></a></p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/pepe-alvar/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Pepe_Alvar-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://virtuanista.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-virtuanista.github.io-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://virtuanista.github.io/"><img src="img/n-b-port-es.webp" height="48" alt="Portafolio"></a>
+<a href="https://www.linkedin.com/in/pepe-alvar/"><img src="img/n-b-li-es.webp" height="48" alt="LinkedIn"></a>
+<a href="https://mogub.app"><img src="img/n-b-mogub-es.webp" height="48" alt="mogub.app"></a>
 </p>
 
 ## Sobre mí
 
-- **10 años en datos corporativos**, de la web a sistemas y a BI: modelos de datos, SQL sobre grandes volúmenes, **ETL con PySpark** y cuadros de mando para dirección (los KPIs de un programa corporativo que ahorra ~1,5 M€ al año).
-- **Desde 2025 construyo sistemas con IA**: texto a SQL con modelos locales, agentes que investigan con fuentes, servidores **MCP** y herramientas para trabajar con agentes de código con método (tareas, evidencias, comprobaciones y despliegue).
-- Escucho ofertas **en remoto** de datos, analytics engineering o IA aplicada.
+**De los datos de una gran empresa a un estudio de IA propio.**
+
+Soy Pepe Alvar, de Madrid. Pasé diez años en datos corporativos: empecé con portales web, seguí con sistemas y bases de datos y terminé en BI, con modelos de datos, SQL sobre grandes volúmenes, pipelines ETL con PySpark y cuadros de mando para dirección.
+
+Desde 2025 aplico esa base a los modelos de lenguaje. Texto a SQL con modelos locales, servidores MCP, agentes que investigan con fuentes y, sobre todo, MOGUB: un estudio de IA para Windows que diseño, programo, publico y vendo yo solo.
+
+Trabajo con agentes de código todos los días, y por eso me obsesiona que todo se pueda comprobar: usuarios de solo lectura, registros, pruebas automáticas, evidencias en cada tarea y nada marcado como hecho sin haberlo visto funcionar.
+
+## Casos
+
+Seis proyectos contados a fondo: qué problema resuelven, cómo están hechos y qué aprendí.
+
+<p align="center">
+<a href="https://virtuanista.github.io/proyectos/mogub/"><img src="img/n-caso-mogub-es.webp" width="49%" alt="MOGUB: Un estudio de IA que vive en tu equipo."></a>
+<a href="https://virtuanista.github.io/proyectos/mogubs-claude-code/"><img src="img/n-caso-mogubs-claude-code-es.webp" width="49%" alt="Mogubs para Claude Code: Orbes que trabajan dentro de tu proyecto."></a>
+</p>
+
+<p align="center">
+<a href="https://virtuanista.github.io/proyectos/mogub-cli/"><img src="img/n-caso-mogub-cli-es.webp" width="49%" alt="Mogub CLI: Un asistente en un solo binario."></a>
+<a href="https://virtuanista.github.io/proyectos/ecos/"><img src="img/n-caso-ecos-es.webp" width="49%" alt="ECOS: La memoria de todas tus conversaciones con IA."></a>
+</p>
+
+<p align="center">
+<a href="https://virtuanista.github.io/proyectos/llmql/"><img src="img/n-caso-llmql-es.webp" width="49%" alt="LLMQL: Pregunta a tu base de datos, sin dejar que el modelo toque nada."></a>
+<a href="https://virtuanista.github.io/proyectos/vxtop/"><img src="img/n-caso-vxtop-es.webp" width="49%" alt="vxtop: Ver qué hace un agente en tu equipo, en 3D."></a>
+</p>
+
+## Trayectoria
+
+<p align="center"><a href="https://virtuanista.github.io/#trayectoria"><img src="img/n-trayectoria-es.webp" width="100%" alt="2025: Producto propio con IA · 2019: Analista de Datos (BI y Estrategia) · 2015: De la web a los sistemas"></a></p>
 
 ## Escaparate
 
@@ -51,7 +79,7 @@ Pulsa una tarjeta para ver el código.
 
 ### 🔒 Privados · 59
 
-El código es privado. Pulsa una tarjeta para ver su ficha en [el portafolio](https://virtuanista.github.io/#proyectos); para pedir acceso, escríbeme [por LinkedIn](https://www.linkedin.com/in/pepe-alvar/).
+El código es privado. Pulsa una tarjeta para ver su ficha en [el portafolio](https://virtuanista.github.io/escaparate/); para pedir acceso, escríbeme [por LinkedIn](https://www.linkedin.com/in/pepe-alvar/).
 
 <p align="center">
 <a href="https://virtuanista.github.io/p/ecos/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/e-ecos-oscuro.webp"><img src="img/e-ecos-claro.webp" width="24%" alt="ECOS: Memoria local de tus conversaciones con IA: busca, mide costes y pregunta. (código privado: abre su ficha)"></picture></a>
@@ -159,30 +187,6 @@ El código es privado. Pulsa una tarjeta para ver su ficha en [el portafolio](ht
 
 ## Stack
 
-**Datos**<br>
-<img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white">
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white">
-<img alt="PySpark" src="https://img.shields.io/badge/PySpark-e25a1c?style=flat-square&logo=apachespark&logoColor=white">
-<img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-fff000?style=flat-square&logo=duckdb&logoColor=black">
-<img alt="SQLite" src="https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white">
-<img alt="MicroStrategy" src="https://img.shields.io/badge/MicroStrategy-d9232e?style=flat-square">
+<p align="center"><img src="img/n-stack-es.webp" width="100%" alt="Datos: SQL, MySQL, PySpark, SQLite FTS5, MicroStrategy, Modelado dimensional · IA: Ollama, llama.cpp, MCP, Claude Code, Embeddings, Whisper · Desarrollo: Python, Rust, Tauri, JavaScript, Node.js, React, Laravel · Gráficos: WebGL, three.js, TensorFlow.js, MediaPipe"></p>
 
-**IA**<br>
-<img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white">
-<img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-ffcc4d?style=flat-square&logo=huggingface&logoColor=black">
-<img alt="MCP" src="https://img.shields.io/badge/MCP-111111?style=flat-square&logo=modelcontextprotocol&logoColor=white">
-<img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-d97757?style=flat-square&logo=claude&logoColor=white">
-<img alt="TensorFlow.js" src="https://img.shields.io/badge/TensorFlow.js-ff6f00?style=flat-square&logo=tensorflow&logoColor=white">
-<img alt="Remotion" src="https://img.shields.io/badge/Remotion-0b84f3?style=flat-square">
-
-**Desarrollo**<br>
-<img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white">
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-<img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white">
-<img alt="C++" src="https://img.shields.io/badge/C++-00599c?style=flat-square&logo=cplusplus&logoColor=white">
-<img alt="Electron" src="https://img.shields.io/badge/Electron-47848f?style=flat-square&logo=electron&logoColor=white">
-<img alt="React" src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=white">
-<img alt="three.js" src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
-<img alt="Laravel" src="https://img.shields.io/badge/Laravel-ff2d20?style=flat-square&logo=laravel&logoColor=white">
-<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569b?style=flat-square&logo=flutter&logoColor=white">
+<p align="center"><sub><a href="https://virtuanista.github.io/">virtuanista.github.io</a> · <a href="https://mogub.app">mogub.app</a> · Hecho con los Mogubs</sub></p>
