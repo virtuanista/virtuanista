@@ -43,41 +43,45 @@ Seis proyectos contados a fondo: qué problema resuelven, cómo están hechos y 
 
 ## Código abierto
 
-16 proyectos con el código a la vista. Pulsa una tarjeta para abrir su repositorio.
+17 proyectos con el código a la vista. Pulsa una tarjeta para abrir su repositorio.
 
 <p align="center">
+<a href="https://github.com/virtuanista/trayecto"><img src="img/n-pub-trayecto-es.webp" width="24%" alt="Trayecto: Ocho libros para entender, no para memorizar: una idea, un dibujo y una pregunta por parada."></a>
 <a href="https://github.com/mogubstudio/mogub"><img src="img/n-pub-mogub-es.webp" width="24%" alt="MOGUB: Estudio de IA local: modelos, escritorio, extensión, CLI en Rust y MCP."></a>
 <a href="https://github.com/vxtop/prisma"><img src="img/n-pub-prisma-es.webp" width="24%" alt="Prisma: Habla y trabaja con Claude en un espacio 3D donde las carpetas son cubos."></a>
 <a href="https://github.com/virtuanista/vision"><img src="img/n-pub-vision-es.webp" width="24%" alt="VISION: Interfaces hechas solo de puntos gaussianos, con estudio y versión Pro."></a>
-<a href="https://github.com/virtuanista/parkour-template"><img src="img/n-pub-parkour-es.webp" width="24%" alt="Parkour Template: Plantilla abierta de parkour en 3.ª persona: vault, cornisas y wall run."></a>
 </p>
 
 <p align="center">
+<a href="https://github.com/virtuanista/parkour-template"><img src="img/n-pub-parkour-es.webp" width="24%" alt="Parkour Template: Plantilla abierta de parkour en 3.ª persona: vault, cornisas y wall run."></a>
 <a href="https://github.com/virtuanista/data-miner"><img src="img/n-pub-dataminer-es.webp" width="24%" alt="DataMiner: Una araña por búsqueda: 45 fuentes, contenido en Markdown y ficheros descargados."></a>
 <a href="https://github.com/virtuanista/knowledge-atlas"><img src="img/n-pub-atlas-es.webp" width="24%" alt="Knowledge Atlas: Seis grafos fractales con 5.958 fuentes: OSINT, IA, datasets y estándares."></a>
 <a href="https://github.com/virtuanista/agent-test"><img src="img/n-pub-agent-es.webp" width="24%" alt="agent-test: Agente de investigación web autónomo con cualquier LLM compatible con OpenAI."></a>
-<a href="https://github.com/virtuanista/neon-arena"><img src="img/n-pub-neon-es.webp" width="24%" alt="NEON ARENA: Shooter PvP en tiempo real: servidor autoritativo, predicción y bots."></a>
 </p>
 
 <p align="center">
+<a href="https://github.com/virtuanista/neon-arena"><img src="img/n-pub-neon-es.webp" width="24%" alt="NEON ARENA: Shooter PvP en tiempo real: servidor autoritativo, predicción y bots."></a>
 <a href="https://github.com/virtuanista/ceniza-protocolo-bastion"><img src="img/n-pub-ceniza-es.webp" width="24%" alt="CENIZA: FPS de oleadas con cooperativo online; arte y sonido procedurales."></a>
 <a href="https://github.com/virtuanista/myrmex"><img src="img/n-pub-myrmex-es.webp" width="24%" alt="MYRMEX: RTS de hormigas: excava, cría castas e investiga. Todo procedural."></a>
 <a href="https://github.com/virtuanista/isleta"><img src="img/n-pub-isleta-es.webp" width="24%" alt="Isleta: Construye y decora tu isla; gráficos y sonido generados por código."></a>
-<a href="https://github.com/virtuanista/retro-fantasy-shooter"><img src="img/n-pub-retro-es.webp" width="24%" alt="Retro Fantasy Shooter: Shoot&#x27;em up de 8 bits con 7 zonas y 8 jefes, sin dependencias."></a>
 </p>
 
 <p align="center">
+<a href="https://github.com/virtuanista/retro-fantasy-shooter"><img src="img/n-pub-retro-es.webp" width="24%" alt="Retro Fantasy Shooter: Shoot&#x27;em up de 8 bits con 7 zonas y 8 jefes, sin dependencias."></a>
 <a href="https://github.com/vxtop/vxtop"><img src="img/n-pub-vxtop-es.webp" width="24%" alt="vxtop: Observatorio 3D de tu equipo, de solo lectura, abierto a agentes por MCP."></a>
 <a href="https://github.com/soniditos/soniditos-desktop"><img src="img/n-pub-sondesk-es.webp" width="24%" alt="Soniditos Desktop: Cliente de escritorio de Soniditos con actualización automática y Discord."></a>
 <a href="https://github.com/virtuanista/vector-explorer"><img src="img/n-pub-vector-es.webp" width="24%" alt="Vector Explorer: Extrae los embeddings de un modelo de lenguaje y los explora en 3D."></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/virtuanista/llmql"><img src="img/n-pub-llmql-es.webp" width="24%" alt="LLMQL: Pregunta a tu base de datos en lenguaje natural: SQL de solo lectura y auditado."></a>
 </p>
 
 ## Escaparate
 
-Los 75 proyectos, públicos y privados, están en la web: cada uno con su ficha, filtros por categoría y buscador.
+Los 76 proyectos, públicos y privados, están en la web: cada uno con su ficha, filtros por categoría y buscador.
 
-<p align="center"><a href="https://virtuanista.github.io/escaparate/"><img src="img/n-todo-es.webp" width="100%" alt="75 proyectos · Ver el escaparate"></a></p>
+<p align="center"><a href="https://virtuanista.github.io/escaparate/"><img src="img/n-todo-es.webp" width="100%" alt="76 proyectos · Ver el escaparate"></a></p>
 
 ## Stack
 
